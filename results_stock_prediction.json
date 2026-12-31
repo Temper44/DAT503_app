@@ -2,217 +2,217 @@
     {
         "Ticker":"V",
         "Date":1774569600000,
-        "ProbUp":0.8810522917,
+        "ProbUp":0.852166656,
         "Signal":"UP"
     },
     {
         "Ticker":"MA",
         "Date":1774569600000,
-        "ProbUp":0.7673394245,
-        "Signal":"UP"
-    },
-    {
-        "Ticker":"NVO",
-        "Date":1774569600000,
-        "ProbUp":0.7202997391,
+        "ProbUp":0.7962755934,
         "Signal":"UP"
     },
     {
         "Ticker":"SAP",
         "Date":1774569600000,
-        "ProbUp":0.6979469026,
+        "ProbUp":0.7404033,
+        "Signal":"UP"
+    },
+    {
+        "Ticker":"NVO",
+        "Date":1774569600000,
+        "ProbUp":0.6953203708,
         "Signal":"UP"
     },
     {
         "Ticker":"META",
         "Date":1774569600000,
-        "ProbUp":0.6778956526,
-        "Signal":"UP"
-    },
-    {
-        "Ticker":"PM",
-        "Date":1774569600000,
-        "ProbUp":0.6512307732,
-        "Signal":"UP"
-    },
-    {
-        "Ticker":"UNH",
-        "Date":1774569600000,
-        "ProbUp":0.6446248781,
-        "Signal":"UP"
-    },
-    {
-        "Ticker":"LLY",
-        "Date":1774569600000,
-        "ProbUp":0.6417536434,
-        "Signal":"UP"
-    },
-    {
-        "Ticker":"BRK-A",
-        "Date":1774569600000,
-        "ProbUp":0.6294789977,
+        "ProbUp":0.6823281567,
         "Signal":"UP"
     },
     {
         "Ticker":"PG",
         "Date":1774569600000,
-        "ProbUp":0.6259518206,
-        "Signal":"UP"
-    },
-    {
-        "Ticker":"MSFT",
-        "Date":1774569600000,
-        "ProbUp":0.618149431,
+        "ProbUp":0.6612601988,
         "Signal":"UP"
     },
     {
         "Ticker":"NVDA",
         "Date":1774569600000,
-        "ProbUp":0.6114290015,
+        "ProbUp":0.6600091622,
         "Signal":"UP"
     },
     {
-        "Ticker":"KO",
+        "Ticker":"MSFT",
         "Date":1774569600000,
-        "ProbUp":0.6060428573,
+        "ProbUp":0.6386606245,
         "Signal":"UP"
     },
     {
-        "Ticker":"HD",
+        "Ticker":"BRK-A",
         "Date":1774569600000,
-        "ProbUp":0.5942898467,
+        "ProbUp":0.637318973,
         "Signal":"UP"
     },
     {
-        "Ticker":"CSCO",
+        "Ticker":"PM",
         "Date":1774569600000,
-        "ProbUp":0.5940602349,
-        "Signal":"UP"
-    },
-    {
-        "Ticker":"WFC",
-        "Date":1774569600000,
-        "ProbUp":0.5908091402,
-        "Signal":"UP"
-    },
-    {
-        "Ticker":"TMUS",
-        "Date":1774569600000,
-        "ProbUp":0.5882180444,
+        "ProbUp":0.6328852166,
         "Signal":"UP"
     },
     {
         "Ticker":"AAPL",
         "Date":1774569600000,
-        "ProbUp":0.587825983,
+        "ProbUp":0.620443974,
         "Signal":"UP"
     },
     {
-        "Ticker":"NVS",
+        "Ticker":"UNH",
         "Date":1774569600000,
-        "ProbUp":0.5795159742,
+        "ProbUp":0.6078614017,
         "Signal":"UP"
     },
     {
-        "Ticker":"RTX",
+        "Ticker":"LLY",
         "Date":1774569600000,
-        "ProbUp":0.5778719894,
+        "ProbUp":0.6043336692,
+        "Signal":"UP"
+    },
+    {
+        "Ticker":"CSCO",
+        "Date":1774569600000,
+        "ProbUp":0.6004124363,
+        "Signal":"UP"
+    },
+    {
+        "Ticker":"KO",
+        "Date":1774569600000,
+        "ProbUp":0.5957978813,
+        "Signal":"UP"
+    },
+    {
+        "Ticker":"HD",
+        "Date":1774569600000,
+        "ProbUp":0.5932685214,
         "Signal":"UP"
     },
     {
         "Ticker":"BABA",
         "Date":1774569600000,
-        "ProbUp":0.573867444,
+        "ProbUp":0.588368349,
         "Signal":"UP"
     },
     {
         "Ticker":"JNJ",
         "Date":1774569600000,
-        "ProbUp":0.5692026299,
+        "ProbUp":0.5839752238,
         "Signal":"UP"
     },
     {
-        "Ticker":"GOOGL",
+        "Ticker":"RTX",
         "Date":1774569600000,
-        "ProbUp":0.5350035364,
-        "Signal":"DOWN"
+        "ProbUp":0.5787080697,
+        "Signal":"UP"
     },
     {
-        "Ticker":"CRM",
+        "Ticker":"TMUS",
         "Date":1774569600000,
-        "ProbUp":0.5293338284,
-        "Signal":"DOWN"
+        "ProbUp":0.571929922,
+        "Signal":"UP"
+    },
+    {
+        "Ticker":"NVS",
+        "Date":1774569600000,
+        "ProbUp":0.5690331765,
+        "Signal":"UP"
+    },
+    {
+        "Ticker":"WFC",
+        "Date":1774569600000,
+        "ProbUp":0.5551044429,
+        "Signal":"UP"
     },
     {
         "Ticker":"BAC",
         "Date":1774569600000,
-        "ProbUp":0.5260238163,
-        "Signal":"DOWN"
-    },
-    {
-        "Ticker":"AMD",
-        "Date":1774569600000,
-        "ProbUp":0.5179592022,
-        "Signal":"DOWN"
-    },
-    {
-        "Ticker":"AZN",
-        "Date":1774569600000,
-        "ProbUp":0.5170163494,
-        "Signal":"DOWN"
-    },
-    {
-        "Ticker":"CAT",
-        "Date":1774569600000,
-        "ProbUp":0.5168769668,
-        "Signal":"DOWN"
-    },
-    {
-        "Ticker":"TM",
-        "Date":1774569600000,
-        "ProbUp":0.5158219301,
-        "Signal":"DOWN"
-    },
-    {
-        "Ticker":"ASML",
-        "Date":1774569600000,
-        "ProbUp":0.5100464693,
+        "ProbUp":0.5499271113,
         "Signal":"DOWN"
     },
     {
         "Ticker":"XOM",
         "Date":1774569600000,
-        "ProbUp":0.5087935205,
+        "ProbUp":0.5347128776,
+        "Signal":"DOWN"
+    },
+    {
+        "Ticker":"CAT",
+        "Date":1774569600000,
+        "ProbUp":0.5177672424,
+        "Signal":"DOWN"
+    },
+    {
+        "Ticker":"AZN",
+        "Date":1774569600000,
+        "ProbUp":0.5175712488,
+        "Signal":"DOWN"
+    },
+    {
+        "Ticker":"ASML",
+        "Date":1774569600000,
+        "ProbUp":0.5141934321,
         "Signal":"DOWN"
     },
     {
         "Ticker":"CVX",
         "Date":1774569600000,
-        "ProbUp":0.5036829493,
+        "ProbUp":0.5111606952,
         "Signal":"DOWN"
     },
     {
         "Ticker":"AMZN",
         "Date":1774569600000,
-        "ProbUp":0.5001074372,
+        "ProbUp":0.5041052179,
         "Signal":"DOWN"
     },
     {
-        "Ticker":"MS",
+        "Ticker":"CRM",
         "Date":1774569600000,
-        "ProbUp":0.4893031845,
+        "ProbUp":0.483722989,
         "Signal":"DOWN"
     },
     {
-        "Ticker":"TSLA",
+        "Ticker":"TM",
         "Date":1774569600000,
-        "ProbUp":0.452990291,
+        "ProbUp":0.4824002368,
+        "Signal":"DOWN"
+    },
+    {
+        "Ticker":"GOOGL",
+        "Date":1774569600000,
+        "ProbUp":0.4780868791,
+        "Signal":"DOWN"
+    },
+    {
+        "Ticker":"AMD",
+        "Date":1774569600000,
+        "ProbUp":0.4773447272,
         "Signal":"DOWN"
     },
     {
         "Ticker":"TSM",
         "Date":1774569600000,
-        "ProbUp":0.4439915233,
+        "ProbUp":0.4752715158,
+        "Signal":"DOWN"
+    },
+    {
+        "Ticker":"MS",
+        "Date":1774569600000,
+        "ProbUp":0.4740493715,
+        "Signal":"DOWN"
+    },
+    {
+        "Ticker":"TSLA",
+        "Date":1774569600000,
+        "ProbUp":0.4115034697,
         "Signal":"DOWN"
     }
 ]
