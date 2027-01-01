@@ -1,0 +1,26 @@
+=== Klassifikationsreport (Test) ===
+              precision    recall  f1-score   support
+
+           0      0.444     0.322     0.373      3797
+           1      0.555     0.677     0.610      4739
+
+    accuracy                          0.519      8536
+   macro avg      0.499     0.499     0.491      8536
+weighted avg      0.505     0.519     0.504      8536
+
+ROC-AUC: 0.503
+Accuracy : 0.519
+Precision: 0.555
+Recall   : 0.677
+
+=== Feature Importances (globales Modell) ===
+Volatility         3593
+SMA_ratio          2791
+Momentum           2250
+DebtEquity         2025
+OperatingMargin    1949
+ProfitMargin       1851
+VolumeChange       1714
+Leverage            914
+Ticker_cat          903
+dtype: int32
